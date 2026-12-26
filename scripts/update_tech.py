@@ -96,7 +96,8 @@ LANG_COLORS = {
     "Kotlin": "#A97BFF", "Swift": "#F05138", "PHP": "#4F5D95", "Dart": "#00B4AB", "Elixir": "#6E4A7E",
 }
 FALLBACK = ["#8B949E", "#6E7681", "#A5A5A5", "#57606A"]
-CARD_EXCLUDE = {"Makefile", "Dockerfile", "Vim Script", "Vim script"}
+CARD_EXCLUDE = EXCLUDE  # カードもバッジと同じ除外リストを使う
+CARD_LANGS = 8  # カードに出す言語数
 
 
 def render_card(stats, totals):
@@ -120,7 +121,7 @@ def render_card(stats, totals):
         out.append(f'<text x="24" y="{y}" font-size="13" fill="{sub}">{escape(label)}</text>')
         out.append(f'<text x="290" y="{y}" font-size="13" font-weight="600" text-anchor="end">{escape(str(val))}</text>')
 
-    langs = [(l, b) for l, b in sorted(totals.items(), key=lambda x: -x[1]) if l not in CARD_EXCLUDE][:6]
+    langs = [(l, b) for l, b in sorted(totals.items(), key=lambda x: -x[1]) if l not in CARD_EXCLUDE][:CARD_LANGS]
     total = sum(b for _, b in langs) or 1
     x, i = 340.0, 0
     segs, legend = [], []
