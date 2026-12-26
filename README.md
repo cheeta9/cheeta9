@@ -26,7 +26,11 @@
 ## 🚀 Recently updated
 
 <!--RECENT_START-->
-- (自動で更新されます)
+- [dotfiles](https://github.com/cheeta9/dotfiles) `Lua`
+- [kotoba](https://github.com/cheeta9/kotoba) `TypeScript`
+- [claude-todo-rails](https://github.com/cheeta9/claude-todo-rails) `Ruby`
+- [claude-todo](https://github.com/cheeta9/claude-todo) `TypeScript`
+- [git-practice](https://github.com/cheeta9/git-practice)
 <!--RECENT_END-->
 
 ## 📫 Links
