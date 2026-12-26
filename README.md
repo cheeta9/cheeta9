@@ -17,10 +17,6 @@
 ![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=white)
 <!--TECH_END-->
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://raw.githubusercontent.com/cheeta9/cheeta9/main/assets/stats.svg?v=ce01aaa1)
-
 ## 📫 Links
 
 - Blog: <!-- URL -->
