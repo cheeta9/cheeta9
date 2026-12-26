@@ -3,9 +3,9 @@
 <g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#E6EDF3">
 <text x="24" y="34" font-size="16" font-weight="600">Top Languages</text>
 <clipPath id="bar"><rect x="24" y="48" width="592" height="10" rx="5"/></clipPath>
-<g clip-path="url(#bar)"><rect x="24.0" y="48" width="425.9" height="10" fill="#3178C6"/><rect x="449.9" y="48" width="123.0" height="10" fill="#CC342D"/><rect x="572.8" y="48" width="17.7" height="10" fill="#DEA584"/><rect x="590.6" y="48" width="12.9" height="10" fill="#F1E05A"/><rect x="603.4" y="48" width="12.3" height="10" fill="#3572A5"/><rect x="615.7" y="48" width="0.3" height="10" fill="#6E7681"/></g>
+<g clip-path="url(#bar)"><rect x="24.0" y="48" width="426.1" height="10" fill="#3178C6"/><rect x="450.1" y="48" width="123.0" height="10" fill="#CC342D"/><rect x="573.1" y="48" width="17.7" height="10" fill="#DEA584"/><rect x="590.8" y="48" width="12.9" height="10" fill="#F1E05A"/><rect x="603.7" y="48" width="12.3" height="10" fill="#3572A5"/></g>
 <circle cx="29" cy="86" r="5" fill="#3178C6"/>
-<text x="40" y="90" font-size="13">TypeScript <tspan fill="#8B949E">71.9%</tspan></text>
+<text x="40" y="90" font-size="13">TypeScript <tspan fill="#8B949E">72.0%</tspan></text>
 <circle cx="177" cy="86" r="5" fill="#CC342D"/>
 <text x="188" y="90" font-size="13">Ruby <tspan fill="#8B949E">20.8%</tspan></text>
 <circle cx="325" cy="86" r="5" fill="#DEA584"/>
@@ -14,7 +14,5 @@
 <text x="484" y="90" font-size="13">JavaScript <tspan fill="#8B949E">2.2%</tspan></text>
 <circle cx="29" cy="114" r="5" fill="#3572A5"/>
 <text x="40" y="118" font-size="13">Python <tspan fill="#8B949E">2.1%</tspan></text>
-<circle cx="177" cy="114" r="5" fill="#6E7681"/>
-<text x="188" y="118" font-size="13">Procfile <tspan fill="#8B949E">0.0%</tspan></text>
 </g>
 </svg>
