@@ -13,7 +13,7 @@ API = "https://api.github.com"
 TOKEN = os.environ["PROFILE_TOKEN"]
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 README = os.path.join(ROOT, "README.md")
-CARD = os.path.join(ROOT, "assets", "stats.svg")
+CARD = os.path.join(ROOT, "assets", "top-langs.svg")
 
 # ---- 設定 -------------------------------------------------------------
 # この言語は集計しても表示しない
@@ -175,7 +175,7 @@ def main():
     new = replace_block(new, "RECENT", recent_block(repos))
     # カードの中身が変わったら画像URLも変えて、GitHub の画像キャッシュを回避する
     digest = hashlib.sha256(open(CARD, "rb").read()).hexdigest()[:8]
-    new = re.sub(r"assets/stats\.svg(\?v=\w+)?", f"assets/stats.svg?v={digest}", new)
+    new = re.sub(r"assets/top-langs\.svg(\?v=\w+)?", f"assets/top-langs.svg?v={digest}", new)
     if new != text:
         open(README, "w", encoding="utf-8").write(new)
     print("languages:", ", ".join(names))
