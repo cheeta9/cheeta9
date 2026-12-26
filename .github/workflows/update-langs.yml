@@ -1,4 +1,4 @@
-name: Update tech stack
+name: Update top languages
 
 on:
   schedule:
@@ -17,7 +17,7 @@ jobs:
       - name: Aggregate languages (including private repos)
         env:
           PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
-        run: python3 scripts/update_tech.py
+        run: python3 scripts/update_langs.py
 
       - name: Commit if changed
         run: |
@@ -28,5 +28,5 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: update tech stack"
+          git commit -m "chore: update top languages"
           git push
