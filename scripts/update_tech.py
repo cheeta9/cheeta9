@@ -13,6 +13,7 @@ API = "https://api.github.com"
 TOKEN = os.environ["PROFILE_TOKEN"]
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 README = os.path.join(ROOT, "README.md")
+CARD = os.path.join(ROOT, "assets", "stats.svg")
 
 # ---- 設定 -------------------------------------------------------------
 # この言語は集計しても表示しない
