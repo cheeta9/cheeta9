@@ -15,7 +15,7 @@ CARD = os.path.join(ROOT, "assets", "top-langs.svg")
 
 # ---- 設定 -------------------------------------------------------------
 # この言語は集計しても表示しない
-EXCLUDE = {"Lua", "Shell", "C", "Makefile", "HTML", "CSS", "SCSS", "Dockerfile", "Vim Script", "Vim script"}
+EXCLUDE = {"Lua", "Shell", "C", "Makefile", "HTML", "CSS", "SCSS", "Dockerfile", "Procfile", "Vim Script", "Vim script"}
 # フォークは集計しない
 INCLUDE_FORKS = False
 # -----------------------------------------------------------------------
