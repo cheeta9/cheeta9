@@ -25,7 +25,7 @@
 
 ## 📊 My GitHub Stats
 
-![GitHub Stats](https://raw.githubusercontent.com/cheeta9/cheeta9/main/assets/stats.svg?v=0)
+![GitHub Stats](https://raw.githubusercontent.com/cheeta9/cheeta9/main/assets/stats.svg?v=7a91f13b)
 
 ## 🚀 Recently updated
 
