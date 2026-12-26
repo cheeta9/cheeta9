@@ -81,9 +81,34 @@ def badge(name):
     return f"![{label}]({url})"
 
 
+def recent_block(repos, limit=5):
+    """最近更新した公開リポジトリ（非公開・フォークは除く）。"""
+    pub = [r for r in repos if not r["private"] and not r["fork"] and r["name"] != "cheeta9"]
+    pub.sort(key=lambda r: r["pushed_at"], reverse=True)
+    lines = []
+    for r in pub[:limit]:
+        desc = f" - {r['description']}" if r.get("description") else ""
+        lang = f" `{r['language']}`" if r.get("language") else ""
+        lines.append(f"- [{r['name']}]({r['html_url']}){lang}{desc}")
+    return "\n".join(lines) or "- (まだありません)"
+
+
+def replace_block(text, name, body):
+    new, n = re.subn(
+        rf"(<!--{name}_START-->\n).*?(\n<!--{name}_END-->)",
+        lambda m: m.group(1) + body + m.group(2),
+        text,
+        flags=re.S,
+    )
+    if n != 1:
+        sys.exit(f"README に <!--{name}_START--> / <!--{name}_END--> が見つかりません")
+    return new
+
+
 def main():
     totals = {}
-    for repo in all_repos():
+    repos = all_repos()
+    for repo in repos:
         if repo["fork"] and not INCLUDE_FORKS:
             continue
         langs, _ = get(repo["languages_url"])
@@ -100,14 +125,8 @@ def main():
 
     block = "\n".join(badge(n) for n in names)
     text = open(README, encoding="utf-8").read()
-    new, n = re.subn(
-        r"(<!--TECH_START-->\n).*?(\n<!--TECH_END-->)",
-        lambda m: m.group(1) + block + m.group(2),
-        text,
-        flags=re.S,
-    )
-    if n != 1:
-        sys.exit("README に <!--TECH_START--> / <!--TECH_END--> が見つかりません")
+    new = replace_block(text, "TECH", block)
+    new = replace_block(new, "RECENT", recent_block(repos))
     if new != text:
         open(README, "w", encoding="utf-8").write(new)
     print("languages:", ", ".join(names))

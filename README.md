@@ -3,6 +3,12 @@
 <!-- ひとこと自己紹介をここに -->
 ここに自己紹介を書く（例: 〇〇を作るのが好きです）
 
+## 👀 About me
+
+- 🔭 いま取り組んでいること: （ここに書く）
+- 🌱 学んでいること: （ここに書く）
+- ⚡ 好きなこと: （ここに書く）
+
 ## 🛠 Tech Stack
 
 <!--TECH_START-->
@@ -16,6 +22,12 @@
 ![Rails](https://img.shields.io/badge/-Rails-D30001?style=for-the-badge&logo=rubyonrails&logoColor=white)
 ![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=white)
 <!--TECH_END-->
+
+## 🚀 Recently updated
+
+<!--RECENT_START-->
+- (自動で更新されます)
+<!--RECENT_END-->
 
 ## 📫 Links
 
