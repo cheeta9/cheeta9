@@ -19,8 +19,7 @@
 
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=cheeta9&show_icons=true&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=cheeta9&layout=compact&hide_border=true)
+![GitHub Stats](https://raw.githubusercontent.com/cheeta9/cheeta9/main/assets/stats.svg)
 
 ## 📫 Links
 
