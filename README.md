@@ -23,6 +23,10 @@
 ![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=white)
 <!--TECH_END-->
 
+## 📊 My GitHub Stats
+
+![GitHub Stats](https://raw.githubusercontent.com/cheeta9/cheeta9/main/assets/stats.svg?v=0)
+
 ## 🚀 Recently updated
 
 <!--RECENT_START-->
