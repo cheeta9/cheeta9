@@ -19,7 +19,7 @@
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://raw.githubusercontent.com/cheeta9/cheeta9/main/assets/stats.svg)
+![GitHub Stats](https://raw.githubusercontent.com/cheeta9/cheeta9/main/assets/stats.svg?v=ce01aaa1)
 
 ## 📫 Links
 

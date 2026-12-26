@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """全リポジトリ（非公開含む）の言語を集計し、README の Tech Stack バッジを更新する。"""
+import hashlib
 import json
 import os
 import re
@@ -182,6 +183,9 @@ def main():
         text,
         flags=re.S,
     )
+    # カードの中身が変わったら画像URLも変えて、GitHub の画像キャッシュを回避する
+    digest = hashlib.sha256(open(CARD, "rb").read()).hexdigest()[:8]
+    new = re.sub(r"assets/stats\.svg(\?v=\w+)?", f"assets/stats.svg?v={digest}", new)
     if n != 1:
         sys.exit("README に <!--TECH_START--> / <!--TECH_END--> が見つかりません")
     if new != text:
