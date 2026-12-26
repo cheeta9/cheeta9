@@ -3,22 +3,18 @@
 <g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#E6EDF3">
 <text x="24" y="34" font-size="16" font-weight="600">Top Languages</text>
 <clipPath id="bar"><rect x="24" y="48" width="592" height="10" rx="5"/></clipPath>
-<g clip-path="url(#bar)"><rect x="24.0" y="48" width="266.3" height="10" fill="#CC342D"/><rect x="290.3" y="48" width="155.8" height="10" fill="#3572A5"/><rect x="446.2" y="48" width="130.9" height="10" fill="#3178C6"/><rect x="577.1" y="48" width="12.7" height="10" fill="#41B883"/><rect x="589.8" y="48" width="11.7" height="10" fill="#F1E05A"/><rect x="601.5" y="48" width="7.9" height="10" fill="#2B2B2B"/><rect x="609.4" y="48" width="5.4" height="10" fill="#DEA584"/><rect x="614.9" y="48" width="1.1" height="10" fill="#00ADD8"/></g>
-<circle cx="29" cy="86" r="5" fill="#CC342D"/>
-<text x="40" y="90" font-size="13">Ruby <tspan fill="#8B949E">45.0%</tspan></text>
-<circle cx="177" cy="86" r="5" fill="#3572A5"/>
-<text x="188" y="90" font-size="13">Python <tspan fill="#8B949E">26.3%</tspan></text>
-<circle cx="325" cy="86" r="5" fill="#3178C6"/>
-<text x="336" y="90" font-size="13">TypeScript <tspan fill="#8B949E">22.1%</tspan></text>
-<circle cx="473" cy="86" r="5" fill="#41B883"/>
-<text x="484" y="90" font-size="13">Vue <tspan fill="#8B949E">2.2%</tspan></text>
-<circle cx="29" cy="114" r="5" fill="#F1E05A"/>
-<text x="40" y="118" font-size="13">JavaScript <tspan fill="#8B949E">2.0%</tspan></text>
-<circle cx="177" cy="114" r="5" fill="#2B2B2B"/>
-<text x="188" y="118" font-size="13">Slim <tspan fill="#8B949E">1.3%</tspan></text>
-<circle cx="325" cy="114" r="5" fill="#DEA584"/>
-<text x="336" y="118" font-size="13">Rust <tspan fill="#8B949E">0.9%</tspan></text>
-<circle cx="473" cy="114" r="5" fill="#00ADD8"/>
-<text x="484" y="118" font-size="13">Go <tspan fill="#8B949E">0.2%</tspan></text>
+<g clip-path="url(#bar)"><rect x="24.0" y="48" width="425.9" height="10" fill="#3178C6"/><rect x="449.9" y="48" width="123.0" height="10" fill="#CC342D"/><rect x="572.8" y="48" width="17.7" height="10" fill="#DEA584"/><rect x="590.6" y="48" width="12.9" height="10" fill="#F1E05A"/><rect x="603.4" y="48" width="12.3" height="10" fill="#3572A5"/><rect x="615.7" y="48" width="0.3" height="10" fill="#6E7681"/></g>
+<circle cx="29" cy="86" r="5" fill="#3178C6"/>
+<text x="40" y="90" font-size="13">TypeScript <tspan fill="#8B949E">71.9%</tspan></text>
+<circle cx="177" cy="86" r="5" fill="#CC342D"/>
+<text x="188" y="90" font-size="13">Ruby <tspan fill="#8B949E">20.8%</tspan></text>
+<circle cx="325" cy="86" r="5" fill="#DEA584"/>
+<text x="336" y="90" font-size="13">Rust <tspan fill="#8B949E">3.0%</tspan></text>
+<circle cx="473" cy="86" r="5" fill="#F1E05A"/>
+<text x="484" y="90" font-size="13">JavaScript <tspan fill="#8B949E">2.2%</tspan></text>
+<circle cx="29" cy="114" r="5" fill="#3572A5"/>
+<text x="40" y="118" font-size="13">Python <tspan fill="#8B949E">2.1%</tspan></text>
+<circle cx="177" cy="114" r="5" fill="#6E7681"/>
+<text x="188" y="118" font-size="13">Procfile <tspan fill="#8B949E">0.0%</tspan></text>
 </g>
 </svg>
